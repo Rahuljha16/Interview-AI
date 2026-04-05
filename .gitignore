@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.local
+.env.development
+.env.production
+
+# logs
+*.log
+npm-debug.log*
+
+# build files
+build/
+dist/
+
+# system files
+.DS_Store
+Thumbs.db
+
+# cache
+.cache/
+.tmp/
+
+# media (optional)
+*.mp4
+*.mov
+*.avi
